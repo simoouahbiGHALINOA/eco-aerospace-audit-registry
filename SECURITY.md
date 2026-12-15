@@ -32,8 +32,7 @@ state and protected-user sessions. See the [cookie and browser storage policy](.
 Never publish cookie values, passwords, access tokens, private signed URLs, or
 sensitive personal information in screenshots, issues, browser
 storage, or public content. If an authentication cookie is exposed, sign out
-and revoke the affected session. Only publish audio you own or are authorized
-to use.
+and revoke the affected session.
 
 ## Vulnerability reporting
 
